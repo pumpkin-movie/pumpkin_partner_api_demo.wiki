@@ -13,3 +13,26 @@
 + Status 403，鉴权失败，拒绝用户访问
 + Status 401，鉴权失败，但是返回用户的Status=200，同时UAC服务会通过Response Header中的location传递一个用户访问的url，给用户响应这个服务地址
 + Status 200，鉴权成功，用户直接访问（如无法调用到uac服务，或者服务无响应，为默认返回值）
+
+## 4. 使用代理伺服器 Proxy 的情況
+使用代理伺服器的情況下，HTTP Header 會有不同的行為。例如 Elite Proxy 如何隱藏客戶端的真實 IP。以下簡單介紹幾種常見的狀況給各位參考。
+
+### 4.1 直接連線 （沒有使用 Proxy）
+- REMOTE_ADDR: 客戶端真實 IP
+- HTTP_VIA: 無
+- HTTP_X_FORWARDED_FOR: 無
+
+### 4.2 Transparent Proxy
+- REMOTE_ADDR: 最後一個代理伺服器 IP
+- HTTP_VIA: 代理伺服器 IP
+- HTTP_X_FORWARDED_FOR: 客戶端真實 IP，後以逗點串接多個經過的代理伺服器 IP
+
+### 4.3 Anonymous Proxy
+- REMOTE_ADDR: 最後一個代理伺服器 IP 
+- HTTP_VIA: 代理伺服器 IP
+- HTTP_X_FORWARDED_FOR: 代理伺服器 IP，後以逗點串接多個經過的代理伺服器 IP
+
+### 4.4 High Anonymity Proxy (Elite Proxy)
+- REMOTE_ADDR: 代理伺服器 IP
+- HTTP_VIA: 無
+- HTTP_X_FORWARDED_FOR: 無 (或以逗點串接多個經過的代理伺服器 IP)
