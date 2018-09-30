@@ -1,5 +1,5 @@
 ## 1. 整体流程
-
+![](https://github.com/pumpkin-movie/pumpkin_partner_api_demo/blob/master/doc/CDN%20UAC-20180930.jpg?raw=true)
 
 ## 2. 参数内容
 + remote_addr,CDN获取到的客户访问的IP地址，一般不会为null值
