@@ -37,3 +37,16 @@ intent.putExtra("PART_ID", 22475);//如不需要定位具体季集，删除这�
 intent.setComponent(componentName);
 startActivity(intent);
 ```
+
+#### 简化  
+android使用action即可定位到具体应用，所以可以放弃类名字段  
+如简化后的影片详情
+``` java
+Intent intent = new Intent();
+intent.setAction(com.vcinema.client.tv.launcher.splash.bundle);
+intent.putExtra("TYPE", 1);
+intent.putExtra("SHORT_PATH", WSWE);//如不需要短路径功能，删除该行
+intent.putExtra("ALBUM_ID", 22472);
+intent.putExtra("VIEW_SOURCE", 100);
+startActivity(intent);
+```
