@@ -27,3 +27,7 @@ intent.setAction(xxx);
 intent.setData(Uri.parse(uri));
 startActivity(intent);
 ```
+
+### 版本日志  
+#### 3.1.5
+跳转影片播放页面功能：扩展电视剧具体季集跳转，即支持传递季id与集id，进行电视剧选集。此前版本不支持电视剧选集功能
