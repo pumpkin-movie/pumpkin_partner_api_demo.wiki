@@ -12,7 +12,7 @@
 #### API 地址及校验信息: 
 
 ```
-测试地址：https://dev-environmental.vcinema.cn:3505/media/redirect_link
+测试地址：https://dev-environmental.vcinema.cn:3505/mvoie/redirect_link
 测试PID：TEST_PID
 测试PID access secret：TEST_ACCESS_SECRET
 ```
