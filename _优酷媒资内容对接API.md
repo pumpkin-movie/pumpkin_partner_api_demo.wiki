@@ -1,4 +1,4 @@
-# 南瓜电影 电影内容对接 API
+# 南瓜电影 媒资内容对接 API
 
 编写者: 韩张钞 
 
@@ -173,7 +173,9 @@ PID access secret:
   1  | offline_movies |  list | 下线内容列表
 
 
-##### 媒资信息（media）- 上线/更新:
+注：剧 - 季 - 集三者同名字段相互独立无关联，值代表其自身的属性。（如 movie_id 代表剧/季/集在业务系统内的媒资 id）
+
+##### 媒资信息（online_movies/update_movies）:
 
 序号  | 字段名称 |   类型   | 备注
 ---- | ------- | ------ | -----
@@ -198,7 +200,7 @@ PID access secret:
 
 序号  | 字段名称 |   类型   | 备注
 ---- | ------- | ------ | -----
-  1  |  movie_id | int  | 电影id
+  1  | movie_id | int  | 季的媒资 id
   2  | movie_title | string | 电影标题
   3  | movie_name |   string   | 电影名称
   4  | movie_alias  |   string | 电影别名
@@ -217,13 +219,12 @@ PID access secret:
 
 序号  | 字段名称 |   类型   | 备注
 ---- | ------- | ------ | -----
-  1  | movie_id | int  | 电影id
+  1  | movie_id | int  | 集的媒资 id
   2  | movie_number | string | 当前的集数
   
-  注：剧 - 季 - 集三者同名字段相互独立，值不同
   
   
-##### 下线媒资信息（media）:
+##### 下线媒资信息（offline_movies）:
 
 序号  | 字段名称 |   类型   | 备注
 ---- | ------- | ------ | -----
