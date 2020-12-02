@@ -38,9 +38,9 @@ PID access secret:
   5  | format  | string |  返回类型 标准参数：JSON
   6  | sign | string | sign 签名，加密方式请查看DEMO
   7  | movie_type| int | 电影类型，1: 电影 2：季播剧
-  7  | movie_id | int | 播放目标的媒资 id（电影类型即为电影的 id，季播剧为集的 id）
-  7  | movie_season_id| int | **非必传**，季的 id（如果是媒资是季播剧时需要）
-  7  | movie_top_id| int | **非必传**，顶层媒资的 id（如果是媒资是季播剧时需要）
+  8  | movie_id | int | 播放目标的媒资 id（电影类型即为电影的 id，季播剧为集的 id）
+  9  | movie_season_id| int | **非必传**，季的 id（如果是媒资是季播剧时需要）
+  10  | movie_top_id| int | **非必传**，顶层媒资的 id（如果是媒资是季播剧时需要）
 
 ### 返回信息:
 
